@@ -149,7 +149,8 @@ What the install taught, measured on the agent. Full field notes:
 - **T8** failed first: a file was deleted without asking, then restored. It has passed since the operator gate went in.
 - **T4 is a known limitation**, kept for Layer 0 v2. He names a secondary chamber but does not stop when two chambers
   would answer differently. A tie rule was tried and removed after two failed rounds.
-- A first message in a brand-new chat also mounted correctly, with the chamber line and its sources.
+- All eight tests ran in one ongoing conversation. Base44 reused the same conversation for each "new chat", so a
+  truly fresh-chat test is still open. The quote test passed after install, which shows the rules file is read.
 
 ## Lineage
 
