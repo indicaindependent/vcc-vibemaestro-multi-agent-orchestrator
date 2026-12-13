@@ -10,9 +10,8 @@
 VibeMaestro is the builder's companion agent for VCC. He is a Base44 Superagent who helps cohorts build, fix, ship
 and protect their apps and media. On VCC on discord, the `@VibeMaestro` bot answers beginner guides in `#help`.
 
-He is the third orchestrator built on the Gunslinger pattern, after Gunslinger 1 (compute) and the Balladeer
-(production). He serves the public, so he is **not a ka-tet seat**, and this repository is his own home for reference
-and the record.
+He is built on the same Gunslinger pattern as the ka-tet's orchestrators, and he runs on Claude Opus. He serves the
+public, so he is **not a ka-tet seat**, and this repository is his own home for reference and the record.
 
 ## Contents
 
@@ -33,9 +32,11 @@ VibeMaestro installed it on 2026-12-13 by writing it into his own rules folder h
 
 - **The text:** [`docs/layer-0/00_layer_0_the_hand.md`](docs/layer-0/00_layer_0_the_hand.md), 5,083 bytes,
   SHA-256 `1448bab429ea7848d31d00fbbb85b56376bde41272dd84fdbf002facfc84bbd7`. Written by Oy, the ka-tet's Archivist.
-- **The operator gate** is a companion rules file installed next to it. A request to delete, overwrite, publish,
-  spend or change access is never its own yes, even from the person operating the session. He describes the step,
-  says whether it can be undone, and acts only on a later, explicit yes.
+- **The operator gate:** [`docs/layer-0/01_operator_gate.md`](docs/layer-0/01_operator_gate.md), 549 bytes,
+  SHA-256 `c2fbc6cc6b42d1f02eac8021487da60f6ac90cd88a191e9efe273fbd9cca6a97`. The companion to Layer 0, with the same
+  authority. A request to delete, overwrite, publish, spend or change access is never its own yes, even from the
+  person operating the session. He describes the step, says whether it can be undone, and acts only on a later,
+  explicit yes.
 - **One correction on the record.** Line 3 of the Layer 0 text lets "the session operator's direct instructions about
   their own account" through. In testing, that let a delete request count as its own yes. The operator gate closes it,
   and the published file stays byte-for-byte what was installed.
@@ -153,6 +154,7 @@ What the install taught, measured on the agent. Full field notes:
 ## Lineage
 
 - [gunslinger-multi-agent-orchestrator](https://github.com/indicaindependent/gunslinger-multi-agent-orchestrator): the pattern, Layer 0 and the chamber model.
+- [second-gunslinger-multi-agent-orchestrator](https://github.com/indicaindependent/second-gunslinger-multi-agent-orchestrator): the human-facing orchestrator.
 - [the-balladeer](https://github.com/indicaindependent/the-balladeer): the production orchestrator.
 - [VCC hub](https://github.com/indicaindependent/vcc): VCC releases and the VCC Standard.
 
